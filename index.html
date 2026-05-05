@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulário</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>Cadastro Completo</h2>
+
+         <form action="https://sheetdb.io/api/v1/f8u4rsifze3k7" method="post">
+
+    <input type="text" name="Nome Completo" placeholder="Nome completo">
+
+    <input type="email" name="Email" placeholder="Email">
+
+    <input type="password" name="Senha" placeholder="Senha">
+
+    <input type="tel" name="Telefone" placeholder="Telefone">
+
+    <input type="date" name="Data">
+
+    <input type="number" name="Idade" placeholder="Idade">
+
+    <input type="text" name="Cidade" placeholder="Cidade">
+
+    <input type="text" name="Estado" placeholder="Estado">
+
+    <input type="text" name="Usuário" placeholder="Usuário">
+
+    <input type="text" name="CPF" placeholder="CPF">
+
+
+    <button type="submit">Enviar</button>
+
+</form>
+
+    <p id="msg"></p>
+</div>
+
+
+<script src="script.js"></script>
+
+<script>
+const form = document.querySelector("form");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault(); 
+
+    const dados = new FormData(form);
+
+    fetch("https://sheetdb.io/api/v1/f8u4rsifze3k7", {
+        method: "POST",
+        body: dados
+    })
+    .then(response => response.json())
+    .then(data => {
+        alert("Formulário enviado com sucesso! 🚀");
+        form.reset();
+    })
+    .catch(error => {
+        alert("Erro ao enviar. Tente novamente!");
+    });
+});
+</script>
+
+</body>
+</html>
