@@ -1,7 +1,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #0f172a;
+    background: #123892;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -10,11 +10,11 @@ body {
 }
 
 .form-container {
-    background: #1e293b;
+    background: #172f57;
     padding: 30px;
     border-radius: 15px;
     width: 300px;
-    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    box-shadow: 0 0 20px rgba(16, 27, 59, 0.5);
 }
 
 h2 {
@@ -32,8 +32,9 @@ input {
     border-radius: 8px;
     border: none;
     outline: none;
-    background: #334155;
+    background: #0b1b63;
     color: #fff;
+    margin-bottom: 10px;
 }
 
 input::placeholder {
@@ -41,10 +42,10 @@ input::placeholder {
 }
 
 button {
-    width: 100%;
+    width: 107%;
     padding: 10px;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
     background: #3b82f6;
     color: white;
     font-weight: bold;
